@@ -1,0 +1,46 @@
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter & temporary files
+.ipynb_checkpoints/
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+
+# Local model backups (preserved locally, not pushed to GitHub)
+*_backup.pkl
+feature_names_backup.pkl
+titanic_model_dt_backup.pkl
+
+# Secrets & environment variables
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / editor configuration
+.vscode/
+.idea/

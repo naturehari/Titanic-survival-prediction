@@ -1,0 +1,55 @@
+# Titanic Survival Prediction — Dark Maritime Theme
+
+[theme]
+base = "dark"
+primaryColor = "#0369A1"             # Deep North Atlantic ocean blue (6.0:1 with white text)
+backgroundColor = "#0B1220"          # Deep midnight slate-navy
+secondaryBackgroundColor = "#131D31" # Elevated slate surface for cards and inputs
+codeBackgroundColor = "#131D31"
+textColor = "#F1F5F9"                # High-contrast light text
+codeTextColor = "#CBD5E1"
+linkColor = "#7DD3FC"
+borderColor = "#26354D"              # Subtle maritime slate border
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+
+# Typography
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["30px", "20px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+linkUnderline = false
+
+# Spacing
+paddingTop = "1.5rem"
+paddingBottom = "2rem"
+
+# Semantic status colors (high-contrast result cards)
+greenColor = "#34D399"
+greenBackgroundColor = "#064E3B"
+greenTextColor = "#ECFDF5"
+redColor = "#F87171"
+redBackgroundColor = "#7F1D1D"
+redTextColor = "#FEF2F2"
+yellowColor = "#FBBF24"
+orangeColor = "#FB923C"
+blueColor = "#60A5FA"
+violetColor = "#A78BFA"
+grayColor = "#94A3B8"
+
+# Sidebar palette kept consistent with main dark theme
+[theme.sidebar]
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#131D31"
+codeBackgroundColor = "#131D31"
+codeTextColor = "#CBD5E1"
+textColor = "#F1F5F9"
+borderColor = "#26354D"
+primaryColor = "#0369A1"
+linkColor = "#7DD3FC"
